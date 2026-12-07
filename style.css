@@ -433,3 +433,19 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .bl-line.en-kicker{margin-top:18px}
 .cl-vow{direction:ltr;unicode-bidi:isolate;font:italic 500 clamp(19px,5.2vw,25px)/1.55 var(--f-lat);color:var(--cocoa);max-width:28ch;margin:14px auto 6px}
 .cl-vow{max-width:31ch;text-wrap:balance}
+/* v5: الآية الأول + Call it fate بعد التاريخ */
+.bl-line.verse{white-space:normal;font-family:var(--f-body);color:var(--cocoa);margin:0 auto 4px;max-width:30ch}
+.bl-line.en-kicker{margin-top:16px}
+.bl-line.en-fate{margin-top:18px;font-size:clamp(36px,10.5vw,56px)}
+/* الوعد متقسم حوالين الصورة */
+.us-vow{direction:ltr;unicode-bidi:isolate;font:italic 500 clamp(19px,5.2vw,25px)/1.55 var(--f-lat);color:var(--cocoa);max-width:30ch;margin:10px auto 0;text-wrap:balance}
+/* أماكن الورد: الصورة الأصلية ورد في الركن الشمال فوق */
+.corner{width:min(36vw,230px)}
+.corner.tl{transform:scale(.8)}.corner.tl.in{transform:none}
+.corner.tr{transform:scaleX(-1) scale(.8)}.corner.tr.in{transform:scaleX(-1)}
+#countdown{padding-top:clamp(150px,40vw,210px)}
+.divider .deco{width:min(104vw,900px)}
+.sprig{top:-20px;right:-12px;left:auto;width:78px;transform:scaleX(-1)}
+.sprig.flip{right:auto;left:-12px;transform:none}
+.bl-line.verse{font-size:clamp(15px,4vw,20px);max-width:none}
+.us-vow{max-width:none;font-size:clamp(16px,4.4vw,23px)}
