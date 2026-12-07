@@ -181,7 +181,7 @@
   const venue = $("#venue");
   const usStage = $("#usStage");
   // كلام أول مشهد بيظهر لوحده بالترتيب بعد الدخلة (من غير سكرول)
-  const bTimes = [0.3, 1.6, 3.4, 5.0, 6.4];
+  const bTimes = [0.3, 1.9, 3.4, 5.0];
   let bTimers = [];
   function resetBloom() {
     bTimers.forEach(clearTimeout); bTimers = [];

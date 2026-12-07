@@ -428,3 +428,8 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .bl-line.en-vow{color:var(--cocoa);font-weight:500;font-size:clamp(18px,4.9vw,23px)}
 .bl-line.en-fate{font-size:clamp(38px,11.5vw,60px)}
 .bl-text{margin-top:-4svh}
+/* الترتيب: Call it fate في الأول، والوعد في الآخر */
+.bl-line.en-fate{margin-top:0}
+.bl-line.en-kicker{margin-top:18px}
+.cl-vow{direction:ltr;unicode-bidi:isolate;font:italic 500 clamp(19px,5.2vw,25px)/1.55 var(--f-lat);color:var(--cocoa);max-width:28ch;margin:14px auto 6px}
+.cl-vow{max-width:31ch;text-wrap:balance}
